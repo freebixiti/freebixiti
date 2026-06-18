@@ -1,4 +1,4 @@
-# Hi, I'm Maxin
+# Hi, I'm Maxim
 
 I'm building Profuuid, an AI-powered career guidance platform that helps users turn assessment, resume, and vacancy data into structured career insights, interview preparation, and job-fit analysis.
 
